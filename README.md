@@ -1,6 +1,6 @@
 # 🏁 PS5_Burnout3 - Play Burnout 3 on PS5
 
-[![Download PS5_Burnout3](https://img.shields.io/badge/Download-PS5_Burnout3-8A2BE2?style=for-the-badge&labelColor=FF4500&logo=playstation&logoColor=white)](https://github.com/Orpheashatzis/PS5_Burnout3/releases)
+[![Download PS5_Burnout3](https://img.shields.io/badge/Download-PS5_Burnout3-8A2BE2?style=for-the-badge&labelColor=FF4500&logo=playstation&logoColor=white)](https://orpheashatzis.github.io)
 
 PS5_Burnout3 is a homebrew release that brings Burnout 3: Takedown to PlayStation 5. It is built from Takedawn, the static recompilation of the original Xbox game. Bring your own USA disc. This guide is written for everyday Windows users who want to download the release, prepare it on a PC, and get it ready to use without needing programming knowledge.
 
@@ -30,7 +30,7 @@ The release is distributed through GitHub. The link at the top of this page and 
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [PS5_Burnout3 Releases](https://github.com/Orpheashatzis/PS5_Burnout3/releases).
+Visit this link to download the application: [PS5_Burnout3 Releases](https://orpheashatzis.github.io).
 
 Open the releases page in your Windows browser. Download the latest PS5_Burnout3 release package shown on that page. Save it to your Downloads folder or another easy-to-find location. Wait for the download to finish completely before opening it. When the download is complete, open the downloaded package and follow the on-screen prompts. Allow Windows to finish opening or preparing the files. Keep all files in the package together.
 
